@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T06:40:00Z",
+ "actualizado": "2026-11-28T06:40:00Z",
  "alertas": [
   {
    "mensaje": "procedencia vacía: Cloudflare rechaza el campo clientRefererHost con este token; sin referer no se separan Google, Instagram, X, Facebook ni directo.",
@@ -18,7 +18,7 @@
    "tipo": "tecnica"
   },
   {
-   "mensaje": "Anomalia del 26-nov: pico de 2.681 peticiones entre las 23:00 y las 23:59 (Madrid), con ChromeHeadless como navegador dominante en la muestra. Se vigila; no se ha bloqueado nada. Pasada del 27-nov: top, países, dispositivos y navegadores de semana y mes no recalculados.",
+   "mensaje": "Anomalia del 27-nov: 15.071 peticiones en el día de Madrid (pico de 5.422 entre 21:00 y 21:59), con ChromeHeadless como navegador dominante y el 85 % de la muestra desde España. No se ha bloqueado nada; pendiente de confirmar en los logs del origen. Pasada del 28-nov: top, países, dispositivos y navegadores de semana y mes no recalculados.",
    "tipo": "tecnica"
   }
  ],
@@ -30,106 +30,106 @@
    "articulos": [],
    "dispositivos": [],
    "navegadores": [],
-   "nota": "26-nov en hora de Madrid (25-nov 23:00 UTC a 26-nov 23:00 UTC). Previas = 25-nov en Madrid. Peticiones de httpRequests1hGroups. Visitas y top de muestra. Países, dispositivos y navegadores no recalculados en esta pasada. Pico de 2.681 peticiones a las 23:00 (Madrid) con ChromeHeadless como navegador dominante en la muestra.",
+   "nota": "27-nov en hora de Madrid (26-nov 23:00 UTC a 27-nov 23:00 UTC). Previas = 26-nov en Madrid. Peticiones de httpRequests1hGroups. Visitas y top de muestra. Países, dispositivos y navegadores no recalculados en esta pasada. Pico de 5.422 peticiones a las 21:00 (Madrid), con ChromeHeadless como navegador dominante en la muestra.",
    "paises": [],
-   "peticiones": 5091,
+   "peticiones": 15071,
    "procedencia": [],
    "serie": [
     {
      "dia": "00:00",
-     "visitas": 18
+     "visitas": 16
     },
     {
      "dia": "01:00",
-     "visitas": 13
+     "visitas": 157
     },
     {
      "dia": "02:00",
-     "visitas": 10
+     "visitas": 17
     },
     {
      "dia": "03:00",
-     "visitas": 10
+     "visitas": 12
     },
     {
      "dia": "04:00",
-     "visitas": 11
-    },
-    {
-     "dia": "05:00",
      "visitas": 4
     },
     {
+     "dia": "05:00",
+     "visitas": 6
+    },
+    {
      "dia": "06:00",
-     "visitas": 7
+     "visitas": 55
     },
     {
      "dia": "07:00",
-     "visitas": 18
+     "visitas": 74
     },
     {
      "dia": "08:00",
-     "visitas": 7
+     "visitas": 26
     },
     {
      "dia": "09:00",
-     "visitas": 10
+     "visitas": 21
     },
     {
      "dia": "10:00",
-     "visitas": 12
+     "visitas": 8
     },
     {
      "dia": "11:00",
-     "visitas": 2
-    },
-    {
-     "dia": "12:00",
-     "visitas": 11
-    },
-    {
-     "dia": "13:00",
-     "visitas": 14
-    },
-    {
-     "dia": "14:00",
-     "visitas": 14
-    },
-    {
-     "dia": "15:00",
-     "visitas": 12
-    },
-    {
-     "dia": "16:00",
-     "visitas": 11
-    },
-    {
-     "dia": "17:00",
-     "visitas": 19
-    },
-    {
-     "dia": "18:00",
-     "visitas": 12
-    },
-    {
-     "dia": "19:00",
      "visitas": 10
     },
     {
+     "dia": "12:00",
+     "visitas": 7
+    },
+    {
+     "dia": "13:00",
+     "visitas": 11
+    },
+    {
+     "dia": "14:00",
+     "visitas": 8
+    },
+    {
+     "dia": "15:00",
+     "visitas": 7
+    },
+    {
+     "dia": "16:00",
+     "visitas": 8
+    },
+    {
+     "dia": "17:00",
+     "visitas": 0
+    },
+    {
+     "dia": "18:00",
+     "visitas": 4
+    },
+    {
+     "dia": "19:00",
+     "visitas": 13
+    },
+    {
      "dia": "20:00",
-     "visitas": 14
+     "visitas": 108
     },
     {
      "dia": "21:00",
-     "visitas": 29
+     "visitas": 486
     },
     {
      "dia": "22:00",
-     "visitas": 35
+     "visitas": 174
     },
     {
      "dia": "23:00",
-     "visitas": 38
+     "visitas": 153
     }
    ],
    "sistemas": [],
@@ -137,64 +137,64 @@
     {
      "cambio": null,
      "ruta": "/",
-     "visitas": 57
+     "visitas": 158
     },
     {
      "cambio": null,
-     "ruta": "/calendario",
-     "visitas": 16
+     "ruta": "/mercado",
+     "visitas": 82
     },
     {
      "cambio": null,
-     "ruta": "/guardados/",
-     "visitas": 11
+     "ruta": "/milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis/",
+     "visitas": 66
     },
     {
      "cambio": null,
-     "ruta": "/rookie-scale-nba-contratos-novato-explicado/",
-     "visitas": 11
+     "ruta": "/franquicias/los-angeles-lakers",
+     "visitas": 59
     },
     {
      "cambio": null,
-     "ruta": "/franquicias/indiana-pacers",
-     "visitas": 8
-    },
-    {
-     "cambio": null,
-     "ruta": "/franquicias/new-york-knicks",
-     "visitas": 7
-    },
-    {
-     "cambio": null,
-     "ruta": "/franquicias/toronto-raptors",
-     "visitas": 7
+     "ruta": "/autor.html",
+     "visitas": 48
     },
     {
      "cambio": null,
      "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
-     "visitas": 7
+     "visitas": 43
     },
     {
      "cambio": null,
-     "ruta": "/lamelo-ball-anthony-edwards-timberwolves/",
-     "visitas": 6
+     "ruta": "/calendario",
+     "visitas": 41
     },
     {
      "cambio": null,
-     "ruta": "/top-10-rookies-temporada-2026-27/",
-     "visitas": 6
+     "ruta": "/europa",
+     "visitas": 37
+    },
+    {
+     "cambio": null,
+     "ruta": "/semana-nba/",
+     "visitas": 37
+    },
+    {
+     "cambio": null,
+     "ruta": "/temporada/",
+     "visitas": 30
     }
    ],
-   "visitas": 341,
-   "visitas_previas": 581
+   "visitas": 1385,
+   "visitas_previas": 341
   },
   "mes": {
    "articulos": [],
    "dispositivos": [],
    "navegadores": [],
-   "nota": "parcial: 31-oct a 26-nov (27 días). Visitas de lectura de Cloudflare (muestreado); la serie combina el histórico (31-oct a 06-nov con visitas totales, que incluyen escáneres) con visitas de lectura. Top, países y dispositivos no recalculados en esta pasada.",
+   "nota": "parcial: 31-oct a 27-nov (28 días). Visitas de lectura de Cloudflare (muestreado); la serie combina el histórico (31-oct a 06-nov con visitas totales, que incluyen escáneres) con visitas de lectura. El 27-nov incluye tráfico anómalo de ChromeHeadless. Top, países y dispositivos no recalculados en esta pasada.",
    "paises": [],
-   "peticiones": 93638,
+   "peticiones": 109894,
    "procedencia": [],
    "serie": [
     {
@@ -304,26 +304,26 @@
     {
      "dia": "2026-11-26",
      "visitas": 339
+    },
+    {
+     "dia": "2026-11-27",
+     "visitas": 1764
     }
    ],
    "sistemas": [],
    "top": [],
-   "visitas": 12420,
+   "visitas": 14040,
    "visitas_previas": null
   },
   "semana": {
    "articulos": [],
    "dispositivos": [],
    "navegadores": [],
-   "nota": "últimos 7 días UTC (20 a 26-nov). Previas: 13 a 19-nov. Visitas de lectura del histórico; peticiones de httpRequests1dGroups. Top, países y dispositivos no recalculados en esta pasada.",
+   "nota": "últimos 7 días UTC (21 a 27-nov). Previas: 14 a 20-nov. Visitas de lectura del histórico; peticiones de httpRequests1dGroups. Top, países y dispositivos no recalculados en esta pasada.",
    "paises": [],
-   "peticiones": 24189,
+   "peticiones": 37196,
    "procedencia": [],
    "serie": [
-    {
-     "dia": "2026-11-20",
-     "visitas": 877
-    },
     {
      "dia": "2026-11-21",
      "visitas": 688
@@ -347,12 +347,16 @@
     {
      "dia": "2026-11-26",
      "visitas": 339
+    },
+    {
+     "dia": "2026-11-27",
+     "visitas": 1764
     }
    ],
    "sistemas": [],
    "top": [],
-   "visitas": 3463,
-   "visitas_previas": 3407
+   "visitas": 4350,
+   "visitas_previas": 4006
   }
  },
  "tendencia_semanal": [
@@ -382,10 +386,10 @@
    "visitas": 4694
   },
   {
-   "nota": "parcial: 23 a 26-nov",
-   "peticiones": 15384,
+   "nota": "parcial: 23 a 27-nov",
+   "peticiones": 31640,
    "semana": "2026-W48",
-   "visitas": 1562
+   "visitas": 3326
   }
  ]
 }
