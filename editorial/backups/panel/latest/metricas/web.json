@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T06:40:00Z",
+ "actualizado": "2026-11-29T06:40:00Z",
  "alertas": [
   {
    "mensaje": "procedencia vacía: Cloudflare rechaza el campo clientRefererHost con este token; sin referer no se separan Google, Instagram, X, Facebook ni directo.",
@@ -18,7 +18,11 @@
    "tipo": "tecnica"
   },
   {
-   "mensaje": "Anomalia del 27-nov: 15.071 peticiones en el día de Madrid (pico de 5.422 entre 21:00 y 21:59), con ChromeHeadless como navegador dominante y el 85 % de la muestra desde España. No se ha bloqueado nada; pendiente de confirmar en los logs del origen. Pasada del 28-nov: top, países, dispositivos y navegadores de semana y mes no recalculados.",
+   "mensaje": "Anomalia recurrente de ChromeHeadless: el 27-nov, pico a las 21:00 (Madrid); el 28-nov, oleada entre las 00:00 y las 03:00 (Madrid), con 2.903 y 1.870 peticiones de ChromeHeadless a las 00:00 y las 02:00 en la muestra. No se ha bloqueado nada; pendiente de confirmar en los logs del origen.",
+   "tipo": "tecnica"
+  },
+  {
+   "mensaje": "Pasada del 29-nov: top, países, dispositivos y navegadores de semana y mes no recalculados.",
    "tipo": "tecnica"
   }
  ],
@@ -30,106 +34,106 @@
    "articulos": [],
    "dispositivos": [],
    "navegadores": [],
-   "nota": "27-nov en hora de Madrid (26-nov 23:00 UTC a 27-nov 23:00 UTC). Previas = 26-nov en Madrid. Peticiones de httpRequests1hGroups. Visitas y top de muestra. Países, dispositivos y navegadores no recalculados en esta pasada. Pico de 5.422 peticiones a las 21:00 (Madrid), con ChromeHeadless como navegador dominante en la muestra.",
+   "nota": "28-nov en hora de Madrid (27-nov 23:00 UTC a 28-nov 23:00 UTC). Previas = 27-nov en Madrid. Peticiones de httpRequests1hGroups. Visitas y top de muestra. Países, dispositivos y navegadores no recalculados en esta pasada. Oleada de ChromeHeadless entre 00:00 y 03:00 (Madrid), distinta de la de ayer a las 21:00.",
    "paises": [],
-   "peticiones": 15071,
+   "peticiones": 9422,
    "procedencia": [],
    "serie": [
     {
      "dia": "00:00",
-     "visitas": 16
+     "visitas": 395
     },
     {
      "dia": "01:00",
-     "visitas": 157
+     "visitas": 38
     },
     {
      "dia": "02:00",
-     "visitas": 17
+     "visitas": 175
     },
     {
      "dia": "03:00",
-     "visitas": 12
+     "visitas": 127
     },
     {
      "dia": "04:00",
-     "visitas": 4
-    },
-    {
-     "dia": "05:00",
-     "visitas": 6
-    },
-    {
-     "dia": "06:00",
-     "visitas": 55
-    },
-    {
-     "dia": "07:00",
-     "visitas": 74
-    },
-    {
-     "dia": "08:00",
-     "visitas": 26
-    },
-    {
-     "dia": "09:00",
-     "visitas": 21
-    },
-    {
-     "dia": "10:00",
-     "visitas": 8
-    },
-    {
-     "dia": "11:00",
-     "visitas": 10
-    },
-    {
-     "dia": "12:00",
-     "visitas": 7
-    },
-    {
-     "dia": "13:00",
-     "visitas": 11
-    },
-    {
-     "dia": "14:00",
-     "visitas": 8
-    },
-    {
-     "dia": "15:00",
-     "visitas": 7
-    },
-    {
-     "dia": "16:00",
-     "visitas": 8
-    },
-    {
-     "dia": "17:00",
-     "visitas": 0
-    },
-    {
-     "dia": "18:00",
-     "visitas": 4
-    },
-    {
-     "dia": "19:00",
      "visitas": 13
     },
     {
+     "dia": "05:00",
+     "visitas": 14
+    },
+    {
+     "dia": "06:00",
+     "visitas": 9
+    },
+    {
+     "dia": "07:00",
+     "visitas": 12
+    },
+    {
+     "dia": "08:00",
+     "visitas": 6
+    },
+    {
+     "dia": "09:00",
+     "visitas": 10
+    },
+    {
+     "dia": "10:00",
+     "visitas": 6
+    },
+    {
+     "dia": "11:00",
+     "visitas": 8
+    },
+    {
+     "dia": "12:00",
+     "visitas": 14
+    },
+    {
+     "dia": "13:00",
+     "visitas": 15
+    },
+    {
+     "dia": "14:00",
+     "visitas": 22
+    },
+    {
+     "dia": "15:00",
+     "visitas": 14
+    },
+    {
+     "dia": "16:00",
+     "visitas": 2
+    },
+    {
+     "dia": "17:00",
+     "visitas": 8
+    },
+    {
+     "dia": "18:00",
+     "visitas": 24
+    },
+    {
+     "dia": "19:00",
+     "visitas": 8
+    },
+    {
      "dia": "20:00",
-     "visitas": 108
+     "visitas": 16
     },
     {
      "dia": "21:00",
-     "visitas": 486
+     "visitas": 10
     },
     {
      "dia": "22:00",
-     "visitas": 174
+     "visitas": 9
     },
     {
      "dia": "23:00",
-     "visitas": 153
+     "visitas": 13
     }
    ],
    "sistemas": [],
@@ -137,64 +141,64 @@
     {
      "cambio": null,
      "ruta": "/",
-     "visitas": 158
-    },
-    {
-     "cambio": null,
-     "ruta": "/mercado",
-     "visitas": 82
-    },
-    {
-     "cambio": null,
-     "ruta": "/milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis/",
-     "visitas": 66
-    },
-    {
-     "cambio": null,
-     "ruta": "/franquicias/los-angeles-lakers",
-     "visitas": 59
-    },
-    {
-     "cambio": null,
-     "ruta": "/autor.html",
-     "visitas": 48
-    },
-    {
-     "cambio": null,
-     "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
-     "visitas": 43
+     "visitas": 65
     },
     {
      "cambio": null,
      "ruta": "/calendario",
-     "visitas": 41
+     "visitas": 55
     },
     {
      "cambio": null,
-     "ruta": "/europa",
-     "visitas": 37
+     "ruta": "/autor.html",
+     "visitas": 40
     },
     {
      "cambio": null,
-     "ruta": "/semana-nba/",
-     "visitas": 37
+     "ruta": "/franquicias",
+     "visitas": 38
     },
     {
      "cambio": null,
-     "ruta": "/temporada/",
-     "visitas": 30
+     "ruta": "/milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis/",
+     "visitas": 34
+    },
+    {
+     "cambio": null,
+     "ruta": "/buscador",
+     "visitas": 34
+    },
+    {
+     "cambio": null,
+     "ruta": "/franquicias/los-angeles-lakers",
+     "visitas": 26
+    },
+    {
+     "cambio": null,
+     "ruta": "/franquicias/boston-celtics",
+     "visitas": 22
+    },
+    {
+     "cambio": null,
+     "ruta": "/mantenimiento.html",
+     "visitas": 20
+    },
+    {
+     "cambio": null,
+     "ruta": "/autor/alejandro-martin-millarengo",
+     "visitas": 19
     }
    ],
-   "visitas": 1385,
-   "visitas_previas": 341
+   "visitas": 968,
+   "visitas_previas": 1385
   },
   "mes": {
    "articulos": [],
    "dispositivos": [],
    "navegadores": [],
-   "nota": "parcial: 31-oct a 27-nov (28 días). Visitas de lectura de Cloudflare (muestreado); la serie combina el histórico (31-oct a 06-nov con visitas totales, que incluyen escáneres) con visitas de lectura. El 27-nov incluye tráfico anómalo de ChromeHeadless. Top, países y dispositivos no recalculados en esta pasada.",
+   "nota": "parcial: 31-oct a 28-nov (29 días). Visitas de lectura de Cloudflare (muestreado); la serie combina el histórico (31-oct a 06-nov con visitas totales, que incluyen escáneres) con visitas de lectura. Incluye tráfico anómalo de ChromeHeadless los días 27 y 28. Top, países y dispositivos no recalculados en esta pasada.",
    "paises": [],
-   "peticiones": 109894,
+   "peticiones": 115375,
    "procedencia": [],
    "serie": [
     {
@@ -308,26 +312,26 @@
     {
      "dia": "2026-11-27",
      "visitas": 1764
+    },
+    {
+     "dia": "2026-11-28",
+     "visitas": 590
     }
    ],
    "sistemas": [],
    "top": [],
-   "visitas": 14040,
+   "visitas": 14460,
    "visitas_previas": null
   },
   "semana": {
    "articulos": [],
    "dispositivos": [],
    "navegadores": [],
-   "nota": "últimos 7 días UTC (21 a 27-nov). Previas: 14 a 20-nov. Visitas de lectura del histórico; peticiones de httpRequests1dGroups. Top, países y dispositivos no recalculados en esta pasada.",
+   "nota": "últimos 7 días UTC (22 a 28-nov). Previas: 15 a 21-nov. Visitas de lectura del histórico; peticiones de httpRequests1dGroups. Top, países y dispositivos no recalculados en esta pasada.",
    "paises": [],
-   "peticiones": 37196,
+   "peticiones": 38314,
    "procedencia": [],
    "serie": [
-    {
-     "dia": "2026-11-21",
-     "visitas": 688
-    },
     {
      "dia": "2026-11-22",
      "visitas": 336
@@ -351,12 +355,16 @@
     {
      "dia": "2026-11-27",
      "visitas": 1764
+    },
+    {
+     "dia": "2026-11-28",
+     "visitas": 590
     }
    ],
    "sistemas": [],
    "top": [],
-   "visitas": 4350,
-   "visitas_previas": 4006
+   "visitas": 4252,
+   "visitas_previas": 4406
   }
  },
  "tendencia_semanal": [
@@ -386,10 +394,10 @@
    "visitas": 4694
   },
   {
-   "nota": "parcial: 23 a 27-nov",
-   "peticiones": 31640,
+   "nota": "parcial: 23 a 28-nov",
+   "peticiones": 37121,
    "semana": "2026-W48",
-   "visitas": 3326
+   "visitas": 3916
   }
  ]
 }
