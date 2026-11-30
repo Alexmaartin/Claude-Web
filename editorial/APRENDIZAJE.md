@@ -29,10 +29,18 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 
 ## Patrones confirmados
 
-- **Opinión en primera persona** («en mi opinión», «creo», «mi lectura», «para mí»), en cierres y bloques de análisis. Aparece en 3 artículos publicados (`como-funciona-draft-nba-sorteo-picks-rondas`, `top-10-rookies-temporada-2026-27` y `miami-heat-2026-27-plantilla-rotacion-claves-arranque`) y en 8 ediciones humanas (2026-11-08 a 2026-11-12). Coincide con `ESTILO.md` §2. Se aplica.
-- **Quitar cifras salariales y bloques de salario cuando la fuente no las confirma.** Dos artículos: Nets (FAQ de salarios, 2026-11-07) y Heat (sección «Contratos y margen salarial», 2026-11-12). Coincide con la regla de no inventar cifras. Se aplica.
+- **Opinión en primera persona** («en mi opinión», «creo», «mi lectura», «para mí»), en cierres y bloques de análisis. Aparece en 4 artículos publicados (`como-funciona-draft-nba-sorteo-picks-rondas`, `top-10-rookies-temporada-2026-27`, `miami-heat-2026-27-plantilla-rotacion-claves-arranque` y `milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis`) y en 10 ediciones humanas con contenido (2026-11-08 a 2026-11-27). Coincide con `ESTILO.md` §2. Se aplica.
+
+## Patrones en revisión (confirmado antes, contradicho después)
+
+- **Quitar cifras salariales y bloques de salario cuando la fuente no las confirma.** Lo confirmé el 2026-11-23 con dos artículos: Nets (FAQ de salarios) y Heat (sección «Contratos y margen salarial»). El 2026-11-27, en el Bucks 2-17, Alejandro deja los salarios (M$, «contrato hasta», 28’6 millones de dinero muerto) y añade una opinión de renovación por «unos 35 millones». Tengo dos casos a favor y uno en contra. Se suspende la aplicación hasta que Alejandro lo aclare. No es una contradicción de `ESTILO.md`, solo de la norma que dedujimos.
 
 ## Patrones observados (pendientes de confirmar)
+
+- **Subtítulo sin etiqueta** («Conclusión: perder sin recompensa» pasa a «Perder sin recompensa», 2026-11-27, Bucks). Pendiente de confirmar.
+- **Nombres de columna en inglés** («Dos vías» pasa a «Two Way», 2026-11-27, Bucks). Pendiente de confirmar; ESTILO no lo regula, pero el resto del texto está en español.
+- **Actualizar cifras al corte semanal y reescribir la frase** (2026-11-26, rookies: `rva3g9oz7gijf4vjc3t5`, Lendeborg, Burries, Thomas, Brown Jr. cambian de cifra). Proceso consistente con `ESTILO.md` §4.8 (cifra con su muestra). Pendiente de confirmar.
+- **Quitar la nota de corte de los promedios** («Promedios hasta el 25 de noviembre… Entre paréntesis…», 2026-11-27, Bucks). Tensión con `ESTILO.md` §4.8 (cada cifra con su muestra). Va a alerta, ver abajo.
 
 - **Etiquetas recortadas** (2026-11-07, 1 artículo, Nets). Del borrador (`nba, plantillas, brooklyn-nets, michael-porter-jr, julius-randle, traspasos`) se publicaron `NBA`, `Michael Porter Jr.` y `traspasos`. Pendiente de ver si se repite.
 - **Categoría publicada: solo «Brooklyn Nets»** (2026-11-07, 1 artículo). Pendiente de confirmar.
@@ -46,6 +54,10 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 
 ## Patrones que contradicen ESTILO.md (alerta, no se aplican)
 
+- **Juicio sobre personas, no sobre el rol** («Giannis… en mi opinión es tóxico», «no tiene sangre de competidor» (Ware), «algo inexplicable» (Dybantsa), 2026-11-26 y 2026-11-27). `ESTILO.md` §2: «El juicio recae sobre el rol y la plantilla, no sobre la persona». Dos ediciones. Alerta de incertidumbre a Alejandro.
+- **Especulación sobre traspasos sin atribuir** («probablemente jueguen a Myles Turner con el objetivo de subir su valor y moverlo en enero», Bucks, 2026-11-27). `ESTILO.md` §2 pide tratar los rumores con cautela y atribuirlos. Alerta de incertidumbre a Alejandro.
+- **Exclamación en el cuerpo** («gracias Indiana!», Bucks, 2026-11-27). `ESTILO.md` §4.2: exclamaciones, 0. Alerta.
+- **Quitar la nota de corte de los promedios** (Bucks, 2026-11-27). `ESTILO.md` §4.8: cifra con su temporada o muestra. Alerta.
 - **Ironía y sarcasmo sobre jugadores** («su salario bien pagado está», «siempre y cuando no busque más sanciones como la del otro día», «deja mucho que desear», «sería raro que mejorase el tiro libre»). Dos artículos (rookies y Heat). `ESTILO.md` §2 prohíbe el sarcasmo sobre personas. Alerta de incertidumbre a Alejandro.
 - **Segunda persona y «vosotros»** («Tranquilo, yo también…», «tu zona», y «sacar vosotros mismos vuestras propias conclusiones» en la guía de los Nets ya publicada). `ESTILO.md` §4.5 pone «vosotros» entre lo que hay que evitar. Alerta de incertidumbre a Alejandro.
 
@@ -53,6 +65,7 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 
 - 2026-10-30: archivo creado. Primera versión sin patrones.
 - 2026-11-07: pasada de comprobación y aprendizaje de la guía de los Nets (encargo de JalandBot). Ver alerta técnica en `editorial/alertas/2026-11-07-nets-comprobacion.md`. Se añaden cuatro patrones observados. Ninguno confirmado todavía.
+- 2026-11-30: pasada semanal (encargo de JalandBot, con novedades: Bucks 2-17 editado a mano antes de publicar; borradores b-ev-06 y b-ev-09 eliminados, no contados). Desde el corte del 2026-11-23: 2 ediciones con contenido (Bucks 2-17, 2026-11-27; rookies «nuevo orden», 2026-11-26) y 1 guardado sin cambios de contenido (`bqfwm9na56no9lhdm1o8`). Las correcciones del Verificador (`ed-…`) no se cuentan. Corpus: 1 artículo nuevo (`milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis`) guardado en `editorial/corpus/nuevos/` y añadido a `AUTORES.tsv` (total 42 de Alejandro en WordPress). Se revisa el patrón de salarios (en revisión) y se añaden cinco alertas. `ESTILO.md` no se ha modificado.
 - 2026-11-23: pasada semanal (encargo de JalandBot). Ediciones humanas desde el 2026-11-07 a las 03:45 UTC (8 documentos, 3 artículos publicados; las correcciones del Verificador no se cuentan). Corpus: 9 artículos nuevos de Alejandro guardados en `editorial/corpus/nuevos/` y añadidos a `corpus/AUTORES.tsv` (total 41 de Alejandro en WordPress). Se confirman dos patrones y se añaden cinco observados. Dos patrones contradicen `ESTILO.md` y pasan a alerta. `ESTILO.md` no se ha modificado.
 
 ## Jerarquía y encargos de JalandBot
