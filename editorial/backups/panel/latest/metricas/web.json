@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T06:40:00Z",
+ "actualizado": "2026-12-01T06:40:00Z",
  "alertas": [
   {
    "mensaje": "procedencia vacía: Cloudflare rechaza el campo clientRefererHost con este token; sin referer no se separan Google, Instagram, X, Facebook ni directo.",
@@ -18,7 +18,11 @@
    "tipo": "tecnica"
   },
   {
-   "mensaje": "Pasada del 30-nov: el día 29 vuelve a niveles normales (1.377 peticiones) tras la oleada de ChromeHeadless de los días 27 y 28; ChromeHeadless queda en 0,2 % de la muestra. Se vigila. Los lunes se recalculan top, países, dispositivos, navegadores y sistemas de semana y mes.",
+   "mensaje": "La consulta muestreada tiene una retención de 4 semanas y 3 días: el top, países, dispositivos, navegadores y sistemas del mes empiezan el 01-nov, no el 31-oct.",
+   "tipo": "tecnica"
+  },
+  {
+   "mensaje": "Anomalia del 30-nov: oleadas de 08:00 (1.089 peticiones) y 13:00 (666), con origen mayoritario en Bélgica y sondeos de rutas de configuración y copias. El filtro de escáneres no cubre .sh, .yaml ni /debug: esas rutas cuentan como lectura en el top. ChromeHeadless queda en 0,2 %.",
    "tipo": "tecnica"
   }
  ],
@@ -30,108 +34,108 @@
    "articulos": [],
    "dispositivos": [
     {
-     "tipo": "desktop",
-     "visitas": 168
+     "tipo": "mobile",
+     "visitas": 169
     },
     {
-     "tipo": "mobile",
-     "visitas": 71
+     "tipo": "desktop",
+     "visitas": 161
     }
    ],
    "navegadores": [],
-   "nota": "29-nov en hora de Madrid (28-nov 23:00 UTC a 29-nov 23:00 UTC). Previas = 28-nov en Madrid. Peticiones de httpRequests1hGroups. Visitas, top, países y dispositivos de muestra. Pico de 577 peticiones a las 14:00 (Madrid), casi todas 4xx, con sondeos de rutas /data/wp/posts/*.json y xmlrpc. ChromeHeadless: 0,2 % de la muestra. Navegadores y sistemas no recalculados en esta pasada.",
+   "nota": "30-nov en hora de Madrid (29-nov 23:00 UTC a 30-nov 23:00 UTC). Previas = 29-nov en Madrid. Peticiones de httpRequests1hGroups. Visitas, top, países y dispositivos de muestra. Oleadas de 08:00 y 13:00 con origen mayoritario en Bélgica y sondeos de rutas de configuración y copias de seguridad.",
    "paises": [
     {
      "pais": "US",
-     "visitas": 174
+     "visitas": 266
     },
     {
-     "pais": "BR",
-     "visitas": 15
+     "pais": "ES",
+     "visitas": 13
+    },
+    {
+     "pais": "SG",
+     "visitas": 12
     },
     {
      "pais": "DE",
-     "visitas": 14
+     "visitas": 12
     },
     {
-     "pais": "MX",
-     "visitas": 9
+     "pais": "BR",
+     "visitas": 6
     },
     {
-     "pais": "IN",
-     "visitas": 7
+     "pais": "UA",
+     "visitas": 4
     },
     {
      "pais": "FR",
-     "visitas": 7
+     "visitas": 4
     },
     {
      "pais": "TR",
-     "visitas": 5
-    },
-    {
-     "pais": "ID",
-     "visitas": 2
+     "visitas": 4
     }
    ],
-   "peticiones": 1377,
+   "peticiones": 3043,
    "procedencia": [],
    "serie": [
     {
      "dia": "00:00",
-     "visitas": 17
+     "visitas": 12
     },
     {
      "dia": "01:00",
-     "visitas": 6
+     "visitas": 7
     },
     {
      "dia": "02:00",
-     "visitas": 14
+     "visitas": 4
     },
     {
      "dia": "03:00",
-     "visitas": 3
+     "visitas": 12
     },
     {
      "dia": "04:00",
-     "visitas": 10
+     "visitas": 29
     },
     {
      "dia": "05:00",
-     "visitas": 20
-    },
-    {
-     "dia": "06:00",
-     "visitas": 13
-    },
-    {
-     "dia": "07:00",
      "visitas": 23
     },
     {
+     "dia": "06:00",
+     "visitas": 8
+    },
+    {
+     "dia": "07:00",
+     "visitas": 10
+    },
+    {
      "dia": "08:00",
-     "visitas": 0
+     "visitas": 13
     },
     {
      "dia": "09:00",
-     "visitas": 6
+     "visitas": 5
     },
     {
      "dia": "10:00",
-     "visitas": 2
+     "visitas": 16
     },
     {
      "dia": "11:00",
-     "visitas": 2
+     "visitas": 6
     },
     {
      "dia": "12:00",
-     "visitas": 14
+     "visitas": 13
     },
     {
      "dia": "13:00",
-     "visitas": 15
+     "visitas": 16
     },
     {
      "dia": "14:00",
@@ -139,39 +143,39 @@
     },
     {
      "dia": "15:00",
-     "visitas": 10
+     "visitas": 13
     },
     {
      "dia": "16:00",
-     "visitas": 6
+     "visitas": 11
     },
     {
      "dia": "17:00",
-     "visitas": 19
-    },
-    {
-     "dia": "18:00",
-     "visitas": 12
-    },
-    {
-     "dia": "19:00",
-     "visitas": 0
-    },
-    {
-     "dia": "20:00",
-     "visitas": 10
-    },
-    {
-     "dia": "21:00",
-     "visitas": 9
-    },
-    {
-     "dia": "22:00",
      "visitas": 6
     },
     {
+     "dia": "18:00",
+     "visitas": 8
+    },
+    {
+     "dia": "19:00",
+     "visitas": 6
+    },
+    {
+     "dia": "20:00",
+     "visitas": 15
+    },
+    {
+     "dia": "21:00",
+     "visitas": 27
+    },
+    {
+     "dia": "22:00",
+     "visitas": 23
+    },
+    {
      "dia": "23:00",
-     "visitas": 16
+     "visitas": 35
     }
    ],
    "sistemas": [],
@@ -179,11 +183,26 @@
     {
      "cambio": null,
      "ruta": "/",
-     "visitas": 37
+     "visitas": 48
     },
     {
      "cambio": null,
      "ruta": "/calendario",
+     "visitas": 15
+    },
+    {
+     "cambio": null,
+     "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
+     "visitas": 12
+    },
+    {
+     "cambio": null,
+     "ruta": "/glosario/",
+     "visitas": 10
+    },
+    {
+     "cambio": null,
+     "ruta": "/franquicias/golden-state-warriors",
      "visitas": 9
     },
     {
@@ -193,53 +212,38 @@
     },
     {
      "cambio": null,
-     "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
-     "visitas": 8
+     "ruta": "/wikiundrafted",
+     "visitas": 9
     },
     {
      "cambio": null,
-     "ruta": "/franquicias/los-angeles-lakers",
+     "ruta": "/franquicias/boston-celtics",
      "visitas": 7
     },
     {
      "cambio": null,
-     "ruta": "/las-5-zapatillas-que-dominan-las-pistas-de-la-nba/",
-     "visitas": 6
+     "ruta": "/franquicias/new-york-knicks",
+     "visitas": 7
     },
     {
      "cambio": null,
-     "ruta": "/temporada/",
-     "visitas": 6
-    },
-    {
-     "cambio": null,
-     "ruta": "/mercado",
-     "visitas": 6
-    },
-    {
-     "cambio": null,
-     "ruta": "/boston-celtics-2026-2027-el-inicio-de-una-nueva-era/",
-     "visitas": 6
-    },
-    {
-     "cambio": null,
-     "ruta": "/glosario/",
+     "ruta": "/morant-isquiotibial-trail-blazers-grizzlies-2026/",
      "visitas": 6
     }
    ],
-   "visitas": 239,
-   "visitas_previas": 968
+   "visitas": 324,
+   "visitas_previas": 239
   },
   "mes": {
    "articulos": [],
    "dispositivos": [
     {
      "tipo": "desktop",
-     "visitas": 12370
+     "visitas": 12000
     },
     {
      "tipo": "mobile",
-     "visitas": 4160
+     "visitas": 3860
     },
     {
      "tipo": "tablet",
@@ -249,50 +253,50 @@
    "navegadores": [
     {
      "nombre": "Unknown",
-     "visitas": 6180
+     "visitas": 6020
     },
     {
      "nombre": "GoogleBot",
-     "visitas": 3230
+     "visitas": 2950
     },
     {
      "nombre": "Chrome",
-     "visitas": 2340
+     "visitas": 2260
     },
     {
      "nombre": "BingBot",
-     "visitas": 1350
+     "visitas": 1320
     },
     {
      "nombre": "ChromeMobile",
-     "visitas": 810
+     "visitas": 780
     },
     {
      "nombre": "Curl",
      "visitas": 750
     }
    ],
-   "nota": "parcial: 31-oct a 29-nov (30 días). Visitas de lectura de Cloudflare (muestreado); la serie combina el histórico (31-oct a 06-nov con visitas totales, que incluyen escáneres) con visitas de lectura. Top, países, dispositivos, navegadores y sistemas de Cloudflare sobre la muestra del periodo.",
+   "nota": "parcial: 01-nov a 30-nov (30 días). Visitas de lectura de Cloudflare (muestreado). La consulta muestreada solo llega a 4 semanas y 3 días, así que el top, países, dispositivos, navegadores y sistemas del mes son del 01 al 30-nov. La serie combina el histórico (31-oct a 06-nov con visitas totales, que incluyen escáneres) con visitas de lectura.",
    "paises": [
     {
      "pais": "US",
-     "visitas": 7450
+     "visitas": 7110
     },
     {
      "pais": "ES",
-     "visitas": 4150
+     "visitas": 4140
     },
     {
      "pais": "RU",
-     "visitas": 1670
+     "visitas": 1510
     },
     {
      "pais": "DE",
-     "visitas": 990
+     "visitas": 970
     },
     {
      "pais": "BR",
-     "visitas": 460
+     "visitas": 430
     },
     {
      "pais": "MX",
@@ -307,7 +311,7 @@
      "visitas": 130
     }
    ],
-   "peticiones": 116788,
+   "peticiones": 119805,
    "procedencia": [],
    "serie": [
     {
@@ -429,28 +433,32 @@
     {
      "dia": "2026-11-29",
      "visitas": 234
+    },
+    {
+     "dia": "2026-11-30",
+     "visitas": 320
     }
    ],
    "sistemas": [
     {
      "nombre": "Unknown",
-     "visitas": 9240
+     "visitas": 9040
     },
     {
      "nombre": "Android",
-     "visitas": 3740
+     "visitas": 3440
     },
     {
      "nombre": "Windows",
-     "visitas": 1530
+     "visitas": 1450
     },
     {
      "nombre": "MacOSX",
-     "visitas": 1520
+     "visitas": 1440
     },
     {
      "nombre": "Linux",
-     "visitas": 270
+     "visitas": 260
     },
     {
      "nombre": "iOS",
@@ -461,7 +469,7 @@
     {
      "cambio": null,
      "ruta": "/",
-     "visitas": 2870
+     "visitas": 2740
     },
     {
      "cambio": null,
@@ -471,12 +479,12 @@
     {
      "cambio": null,
      "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
-     "visitas": 420
+     "visitas": 400
     },
     {
      "cambio": null,
      "ruta": "/mercado",
-     "visitas": 330
+     "visitas": 310
     },
     {
      "cambio": null,
@@ -495,21 +503,21 @@
     },
     {
      "cambio": null,
+     "ruta": "/franquicias/los-angeles-lakers",
+     "visitas": 180
+    },
+    {
+     "cambio": null,
      "ruta": "/jugadores",
-     "visitas": 190
+     "visitas": 180
     },
     {
      "cambio": null,
      "ruta": "/franquicias",
-     "visitas": 190
-    },
-    {
-     "cambio": null,
-     "ruta": "/franquicias/los-angeles-lakers",
      "visitas": 180
     }
    ],
-   "visitas": 14630,
+   "visitas": 14140,
    "visitas_previas": null
   },
   "semana": {
@@ -517,11 +525,11 @@
    "dispositivos": [
     {
      "tipo": "desktop",
-     "visitas": 3184
+     "visitas": 3183
     },
     {
      "tipo": "mobile",
-     "visitas": 1046
+     "visitas": 1053
     },
     {
      "tipo": "tablet",
@@ -535,7 +543,7 @@
     },
     {
      "nombre": "GoogleBot",
-     "visitas": 724
+     "visitas": 731
     },
     {
      "nombre": "TwitterBot",
@@ -543,7 +551,7 @@
     },
     {
      "nombre": "Chrome",
-     "visitas": 646
+     "visitas": 649
     },
     {
      "nombre": "ChromeMobile",
@@ -551,18 +559,18 @@
     },
     {
      "nombre": "BingBot",
-     "visitas": 336
+     "visitas": 332
     }
    ],
-   "nota": "últimos 7 días UTC (23 a 29-nov). Previas: 16 a 22-nov. Visitas de lectura del histórico; peticiones de httpRequests1dGroups. Top de muestra de Cloudflare con cambio frente a la semana previa.",
+   "nota": "últimos 7 días UTC (24 a 30-nov). Previas: 17 a 23-nov. Visitas de lectura del histórico; peticiones de httpRequests1dGroups. Top, países, dispositivos, navegadores y sistemas recalculados el 01-dic sobre la muestra del periodo (23 a 30-nov).",
    "paises": [
     {
      "pais": "ES",
-     "visitas": 1861
+     "visitas": 1862
     },
     {
      "pais": "US",
-     "visitas": 1756
+     "visitas": 1759
     },
     {
      "pais": "DE",
@@ -579,15 +587,19 @@
     {
      "pais": "GB",
      "visitas": 45
+    },
+    {
+     "pais": "CA",
+     "visitas": 37
+    },
+    {
+     "pais": "IN",
+     "visitas": 33
     }
    ],
-   "peticiones": 38534,
+   "peticiones": 38152,
    "procedencia": [],
    "serie": [
-    {
-     "dia": "2026-11-23",
-     "visitas": 357
-    },
     {
      "dia": "2026-11-24",
      "visitas": 269
@@ -611,24 +623,28 @@
     {
      "dia": "2026-11-29",
      "visitas": 234
+    },
+    {
+     "dia": "2026-11-30",
+     "visitas": 320
     }
    ],
    "sistemas": [
     {
      "nombre": "Unknown",
-     "visitas": 2251
+     "visitas": 2247
     },
     {
      "nombre": "Android",
-     "visitas": 978
+     "visitas": 985
     },
     {
      "nombre": "Windows",
-     "visitas": 550
+     "visitas": 551
     },
     {
      "nombre": "MacOSX",
-     "visitas": 359
+     "visitas": 361
     },
     {
      "nombre": "iOS",
@@ -646,9 +662,9 @@
      "visitas": 542
     },
     {
-     "cambio": 4,
+     "cambio": 1.3,
      "ruta": "/calendario",
-     "visitas": 155
+     "visitas": 153
     },
     {
      "cambio": 2.4,
@@ -671,9 +687,9 @@
      "visitas": 99
     },
     {
-     "cambio": -30.2,
+     "cambio": -27.8,
      "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
-     "visitas": 88
+     "visitas": 91
     },
     {
      "cambio": 32.2,
@@ -691,8 +707,8 @@
      "visitas": 67
     }
    ],
-   "visitas": 4150,
-   "visitas_previas": 4397
+   "visitas": 4113,
+   "visitas_previas": 4425
   }
  },
  "tendencia_semanal": [
@@ -722,10 +738,15 @@
    "visitas": 4694
   },
   {
-   "nota": "parcial: 23 a 29-nov",
    "peticiones": 38534,
    "semana": "2026-W48",
    "visitas": 4150
+  },
+  {
+   "nota": "parcial: solo 30-nov",
+   "peticiones": 3017,
+   "semana": "2026-W49",
+   "visitas": 320
   }
  ]
 }
