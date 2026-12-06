@@ -1,0 +1,8 @@
+{
+ "actualizado_en": "2026-11-30T10:00:00.000Z",
+ "contexto": "editorial/vivos/PROMPT.md",
+ "estado": "abierta",
+ "fecha": "2026-11-30T10:00:00+00:00",
+ "mensaje": "Vivo rookies, actualización semanal (datos hasta los partidos del 29 de nov). Panel b-vivo-rookies-2026-27 a versión 15: se actualizan solo los bloques stats y la fecha («Actualizado el 29 de noviembre de 2026»). Cambian 7 de 10 bloques: Acuff (40’1→40’2% TC), Lendeborg (19’0→18’9 pts, 3’6→3’5 ast, 45’6→45’1% TC, 35’5→35’1% 3P, 17→19 PJ), Dybantsa (15→16 PJ, 34’4→34’5 min, 7’2→7’1 reb, 42’0→41’3% TC, 24’6→26’7% 3P), Peterson (19→20 PJ, 15’9→16’1 pts, 40’1→40’4% TC, 31’0→30’3% 3P), Thomas (15→16 PJ), Brown Jr. (12→15 PJ, 23’4→23’7 min, 11’9→12’3 pts, 2’0→1’9 reb, 35’5→37’7% TC, 34’2→35’2% 3P), Burries (18→21 PJ, 23’1→23’9 min, 11→12’0 pts, 5’6→5’7 reb, 2’5→2’6 ast, 44’4→44’8% TC, 30’4→30’0% 3P). Sin cambios: Wilson, Boozer, Mara. Fuera de los marcadores, el panel coincidía con WordPress 1885: no se copió nada ni se tocó WordPress. Las titularidades («como titular») no vienen en los datos de hoy: se mantienen las de la semana pasada hasta verificarlas. Publicador no ejecutado.",
+ "tipo": "tecnica"
+}
