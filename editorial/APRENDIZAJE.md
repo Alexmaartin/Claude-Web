@@ -29,7 +29,9 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 
 ## Patrones confirmados
 
-- **Opinión en primera persona** («en mi opinión», «creo», «mi lectura», «para mí»), en cierres y bloques de análisis. Aparece en 4 artículos publicados (`como-funciona-draft-nba-sorteo-picks-rondas`, `top-10-rookies-temporada-2026-27`, `miami-heat-2026-27-plantilla-rotacion-claves-arranque` y `milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis`) y en 10 ediciones humanas con contenido (2026-11-08 a 2026-11-27). Coincide con `ESTILO.md` §2. Se aplica.
+- **Opinión en primera persona** («en mi opinión», «creo», «mi lectura», «para mí»), en cierres y bloques de análisis. Aparece en 5 artículos publicados (`como-funciona-draft-nba-sorteo-picks-rondas`, `top-10-rookies-temporada-2026-27`, `miami-heat-2026-27-plantilla-rotacion-claves-arranque`, `milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis` y `mayores-robos-draft-nba-jokic-ginobili`) y en 12 ediciones humanas con contenido (2026-11-08 a 2026-12-03). Coincide con `ESTILO.md` §2. Se aplica.
+
+- **Quitar frases de fuentes del cuerpo.** Confirmado el 2026-12-07 con dos artículos: Heat (2026-11-12, «Las cifras proceden de…» fuera de la intro) y robos del draft (2026-12-03, «Los datos… salen de las páginas de cada draft»). Va en paralelo con la instrucción de Basketball-Reference solo para verificar, que es explícita.
 
 ## Patrones en revisión (confirmado antes, contradicho después)
 
@@ -45,7 +47,6 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 - **Etiquetas recortadas** (2026-11-07, 1 artículo, Nets). Del borrador (`nba, plantillas, brooklyn-nets, michael-porter-jr, julius-randle, traspasos`) se publicaron `NBA`, `Michael Porter Jr.` y `traspasos`. Pendiente de ver si se repite.
 - **Categoría publicada: solo «Brooklyn Nets»** (2026-11-07, 1 artículo). Pendiente de confirmar.
 - **Quitar el calendario de próximos partidos** (2026-11-12, 1 artículo, Heat). Pendiente de confirmar.
-- **Quitar frases de fuentes del cuerpo** (2026-11-12, Heat: «Las cifras proceden de…» fuera de la intro). Pendiente de confirmar.
 - **Lista en líneas sueltas, no en prosa** (2026-11-12, 1 artículo, rookies: las cuatro variables en líneas separadas). Tensión leve con `ESTILO.md` §1 («las listas van en prosa»). No se aplica hasta que Alejandro lo decida.
 
 **Basketball-Reference solo para verificar, no como fuente del texto.** Aparece en tres correcciones con motivo «Instrucción de Alejandro» (`ed-20261108-draft-v3-01`, `ed-20261109-heat-07`, `ed-20261111-heat-03`). Es una instrucción explícita recogida en las ediciones, no un patrón. Se propone como preferencia expresa para que Alejandro la confirme en `ESTILO.md`. Mientras tanto, la redacción la aplica (no se cita Basketball-Reference en el cuerpo).
@@ -53,6 +54,9 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 **Cifras de la guía de los Nets: correcciones del Verificador, no cambios de Alejandro ni patrones.** La versión publicada procede de las correcciones del Verificador contrastadas con Basketball-Reference (ediciones `ed-20261107-nets-01` a `08`). No se registra como patrón.
 
 ## Patrones que contradicen ESTILO.md (alerta, no se aplican)
+
+- **Mayúsculas y «histórico» en el cuerpo** («ROBO, HISTÓRICO», robos del draft, 2026-12-03). `ESTILO.md` §4.4: mayúsculas en líneas de texto, 0. `ESTILO.md` §4.7: «histórico» solo con un dato que lo sostenga. Alerta de incertidumbre a Alejandro.
+- **Quitar avisos de verificación** («Lo que no esté verificado, no entra», «sin años en mi fuente», robos del draft, 2026-12-03). Choca con la práctica de verificar antes de publicar que sostiene `ESTILO.md` §4.8. Alerta de incertidumbre.
 
 - **Juicio sobre personas, no sobre el rol** («Giannis… en mi opinión es tóxico», «no tiene sangre de competidor» (Ware), «algo inexplicable» (Dybantsa), 2026-11-26 y 2026-11-27). `ESTILO.md` §2: «El juicio recae sobre el rol y la plantilla, no sobre la persona». Dos ediciones. Alerta de incertidumbre a Alejandro.
 - **Especulación sobre traspasos sin atribuir** («probablemente jueguen a Myles Turner con el objetivo de subir su valor y moverlo en enero», Bucks, 2026-11-27). `ESTILO.md` §2 pide tratar los rumores con cautela y atribuirlos. Alerta de incertidumbre a Alejandro.
@@ -63,6 +67,7 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 
 ## Historial
 
+- 2026-12-07: pasada semanal (encargo de JalandBot). Desde el corte del 2026-11-30: 2 ediciones con contenido, ambas en `mayores-robos-draft-nba-jokic-ginobili` (2026-12-03, `yebg5llcw1pon9omjb8f` y `2a6mlnt3eofy4zsiz83m`). Las correcciones del Verificador no se cuentan. Corpus: 1 artículo nuevo (`mayores-robos-draft-nba-jokic-ginobili`, 2026-12-06) guardado en `editorial/corpus/nuevos/` y añadido a `AUTORES.tsv` (total 43 de Alejandro en WordPress). Se confirma «quitar frases de fuentes» (2 artículos) y se añaden dos alertas. Hay además un error factual nuevo (Rodman, puesto 27 → 57), que va en la alerta técnica, no en patrones. `ESTILO.md` no se ha modificado.
 - 2026-10-30: archivo creado. Primera versión sin patrones.
 - 2026-11-07: pasada de comprobación y aprendizaje de la guía de los Nets (encargo de JalandBot). Ver alerta técnica en `editorial/alertas/2026-11-07-nets-comprobacion.md`. Se añaden cuatro patrones observados. Ninguno confirmado todavía.
 - 2026-11-30: pasada semanal (encargo de JalandBot, con novedades: Bucks 2-17 editado a mano antes de publicar; borradores b-ev-06 y b-ev-09 eliminados, no contados). Desde el corte del 2026-11-23: 2 ediciones con contenido (Bucks 2-17, 2026-11-27; rookies «nuevo orden», 2026-11-26) y 1 guardado sin cambios de contenido (`bqfwm9na56no9lhdm1o8`). Las correcciones del Verificador (`ed-…`) no se cuentan. Corpus: 1 artículo nuevo (`milwaukee-bucks-2-17-sin-primera-ronda-draft-2027-giannis`) guardado en `editorial/corpus/nuevos/` y añadido a `AUTORES.tsv` (total 42 de Alejandro en WordPress). Se revisa el patrón de salarios (en revisión) y se añaden cinco alertas. `ESTILO.md` no se ha modificado.
