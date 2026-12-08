@@ -5,7 +5,7 @@ Lo mantiene el agente de Analítica cada día (ver `PROMPT.md` y `CONTEXTO.md`, 
 | Problema | Detectado | Último visto | Días abierto | Estado | Nota |
 |---|---|---|---|---|---|
 | 410 en la portada «/» (también a Googlebot) | 15/11 | 07/12 | 23 | abierto | 07/12 (día de Madrid, 1h): 54 respuestas 410 en el día (60 el 06/12). Sigue siendo prioridad. Pendiente de medir la proporción en la muestra de Googlebot del 07/12. |
-| Caché casi apagada | 14/11 | 07/12 | 24 | abierto, sube | 07/12: 17,2 % en el día de Madrid (978 de 5.694) y 23,0 % en el día UTC, frente al 5,8 % del 06/12. Sube sobre todo por las peticiones repetidas de fuentes, JSON y JS del pico de las 23:00 (Madrid). No hay cambio de configuración a la vista. |
+| Caché casi apagada | 14/11 | 07/12 | 24 | abierto, sube | 07/12: 17,2 % en el día de Madrid (978 de 5.694) y 23,0 % en el día UTC, frente al 5,8 % del 06/12. El 81 % de las peticiones en caché del día (792 de 978) están en el pico de las 23:00 (Madrid), con un 53 % de caché en esa hora. El resto del día la caché está casi a cero. No hay cambio de configuración a la vista. |
 | xmlrpc.php accesible | 14/11 | 06/12 | 24 | abierto, sin dato del 07/12 | El 07/12 no lo he revisado en la muestra. Hay que bloquearlo del todo. |
 | 404 en `/data/wp/posts/<equipo>.json` | 22/11 | 06/12 | 16 | abierto, sin confirmar | No aparecen en la muestra del 04, 05 y 06/12. El 07/12 no lo he revisado. Vigilar un día más antes de cerrarlo. |
 | 503 del origen | 04/12 | 07/12 | 5 | confirmado en 1h | Totales de 1h: 56 respuestas 503 el 04/12, 22 el 06/12 y 2 el 07/12. El 07/12 hubo además 1 500, 1 525 y 2 530. La causa sigue sin confirmar: hay que revisar los logs del origen. |
