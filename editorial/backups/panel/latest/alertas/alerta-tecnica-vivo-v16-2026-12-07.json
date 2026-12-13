@@ -1,0 +1,6 @@
+{
+ "borrador": "b-vivo-rookies-2026-27",
+ "fecha": "2026-12-07",
+ "resumen": "Verificacion vivo v16 (solo lectura sobre el borrador). Bloques stats: los 10 coinciden con editorial/datos/ultimo (datos hasta el 6-dic). Titularidades contra Basketball-Reference (NBA_2027_per_game): NO coinciden en 6 de 7. Acuff: texto 17, BR 21 (21 PJ). Lendeborg: texto 17, BR 21 (21 PJ). Dybantsa: texto 15, BR 18 (18 PJ). Peterson: texto 19, BR 23 (23 PJ). Burries: texto 10, BR 11 (23 PJ). Brown Jr.: texto 1, BR 6 (17 PJ). Thomas: texto 3, BR 3, OK. Altura de Mara: el texto dice 2'21; BR (ficha maraad01) da 7-2 (218 cm), es decir 2'18. Pendiente: corregir las seis titularidades y la altura en los bloques stats y el texto; no aplicado en esta pasada (solo lectura). Fuente: BR, pagina de per game 2026-27 y ficha de Aday Mara, consultadas el 7-dic-2026. Estado y imagen_url sin cambios.",
+ "tipo": "tecnica"
+}

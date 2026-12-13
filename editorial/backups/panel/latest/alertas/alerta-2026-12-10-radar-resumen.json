@@ -1,0 +1,7 @@
+{
+ "contexto": "Fuente activa: ESPN NBA News (RSS, 16 elementos, HTTP 200). Nuevas: ranking de los 25 menores de 25, Doncic fuera ante el Jazz, Kawhi en la G League, debut de Murray con los Suns, Brunson Atleta del Año, ranking de poder con las lecciones de la NBA Cup y la oleada de lesiones. Descartadas: 2 por filtro editorial (lista prohibida). Ya existían: 7. Incidencia corregida: la noticia de Karabell se guardó con un ID erróneo en la pasada anterior y se ha recreado con el ID correcto. NBA.com sigue pendiente de verificar. Sin redacción ni métricas, según el encargo.",
+ "estado": "abierta",
+ "fecha": "2026-12-10T07:15:00+00:00",
+ "mensaje": "Pasada diaria del Radar: 7 noticias nuevas, 7 ya existentes, 2 descartadas. Sin errores de descarga.",
+ "tipo": "tecnica"
+}
