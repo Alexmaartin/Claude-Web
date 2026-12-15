@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T06:40:00Z",
+ "actualizado": "2026-12-15T06:40:00Z",
  "alertas": [
   {
    "mensaje": "procedencia vacía: Cloudflare rechaza el campo clientRefererHost con este token; sin referer no se separan Google, Instagram, X, Facebook ni directo.",
@@ -26,11 +26,11 @@
    "tipo": "tecnica"
   },
   {
-   "mensaje": "Pasada del 14-dic: 13-dic con 5.053 peticiones (1h, Madrid), 336 visitas de lectura (sin escáneres), 3.065 respuestas 4xx (2.721 de ellas 403) y ningún 5xx. Sondeos de ficheros de configuración y credenciales en la mayoría de los 403. Origen de los sondeos sin confirmar; qué regla devuelve los 403 sin comprobar.",
+   "mensaje": "Pasada del 15-dic: 14-dic con 2.411 peticiones (1h, Madrid), 613 visitas de lectura (sin escáneres) y 357 respuestas 4xx (167 de ellas 403), sin 5xx. Recálculo del lunes de top, países, dispositivos, navegadores y sistemas de la semana y del mes. Opera aparece como navegador dominante en la muestra de 00:00 Madrid (776 de la muestra de esa hora). Causas no confirmadas.",
    "tipo": "tecnica"
   },
   {
-   "mensaje": "Semana W50 (07-dic a 13-dic) completa: peticiones 24.176 + 5.053 del 13-dic (criterio mixto de la fila: 1h de Madrid para cada día), visitas de lectura 4.498 (UTC).",
+   "mensaje": "Semana W50 (07-dic a 13-dic) completa: peticiones 29.229 (1h de Madrid para cada día) y visitas de lectura 4.498 (UTC).",
    "tipo": "tecnica"
   }
  ],
@@ -43,273 +43,269 @@
    "dispositivos": [
     {
      "tipo": "desktop",
-     "visitas": 180
+     "visitas": 528
     },
     {
      "tipo": "mobile",
-     "visitas": 147
-    },
-    {
-     "tipo": "tablet",
-     "visitas": 13
+     "visitas": 114
     }
    ],
    "navegadores": [
     {
+     "nombre": "Unknown",
+     "visitas": 355
+    },
+    {
      "nombre": "GoogleBot",
-     "visitas": 108
+     "visitas": 102
     },
     {
      "nombre": "Chrome",
-     "visitas": 62
-    },
-    {
-     "nombre": "Unknown",
-     "visitas": 54
-    },
-    {
-     "nombre": "ChromeMobile",
-     "visitas": 38
+     "visitas": 74
     },
     {
      "nombre": "BingBot",
-     "visitas": 35
+     "visitas": 34
     },
     {
-     "nombre": "AppleBot",
-     "visitas": 19
-    },
-    {
-     "nombre": "MobileSafari",
-     "visitas": 12
-    },
-    {
-     "nombre": "Edge",
-     "visitas": 4
-    }
-   ],
-   "nota": "13-dic en hora de Madrid (12-dic 23:00 UTC a 13-dic 23:00 UTC). Previas = 12-dic en Madrid. Peticiones de httpRequests1hGroups. Visitas, top, países, dispositivos, navegadores y sistemas de muestra, sin escáneres (4 visitas excluidas). Día anómalo: 5.053 peticiones y 3.065 respuestas 4xx (2.721 de ellas 403, principalmente sondeos de ficheros de configuración y credenciales), con caché al 7,7 %. Ningún 5xx en 1h. Pico 4xx de 09:00 Madrid (842 de 1.047 peticiones). En la muestra de las 16:00 Madrid, /wp-admin/admin-ajax.php suma 497 de 1.505 peticiones. EE. UU. 216 visitas de muestra, origen no identificado.",
-   "paises": [
-    {
-     "pais": "US",
-     "visitas": 216
-    },
-    {
-     "pais": "ES",
-     "visitas": 24
-    },
-    {
-     "pais": "DE",
+     "nombre": "ChromeMobile",
      "visitas": 20
     },
     {
-     "pais": "CN",
-     "visitas": 14
+     "nombre": "Opera",
+     "visitas": 16
     },
     {
-     "pais": "AR",
+     "nombre": "AppleBot",
+     "visitas": 12
+    },
+    {
+     "nombre": "Curl",
+     "visitas": 12
+    }
+   ],
+   "nota": "14-dic en hora de Madrid (13-dic 23:00 UTC a 14-dic 23:00 UTC). Previas = 13-dic en Madrid. Peticiones de httpRequests1hGroups. Visitas, top, países, dispositivos, navegadores y sistemas de muestra, sin escáneres (29 visitas excluidas en la lectura; la serie por hora incluye escáneres). Picos: 00:00 Madrid (477 peticiones, muestra con Opera en 776 de ~1.000 peticiones de muestra de esa hora, /wp-admin/admin-ajax.php y /wp-json/wp/v2/tags); 15:00 Madrid (456 peticiones, Chrome en la muestra, /wp-admin/admin-ajax.php). EE. UU. 549 visitas de muestra de 642 (85 %), origen no identificado.",
+   "paises": [
+    {
+     "pais": "US",
+     "visitas": 549
+    },
+    {
+     "pais": "ES",
+     "visitas": 21
+    },
+    {
+     "pais": "CN",
      "visitas": 11
     },
     {
-     "pais": "GB",
-     "visitas": 9
+     "pais": "DE",
+     "visitas": 11
     },
     {
-     "pais": "SG",
-     "visitas": 6
+     "pais": "SE",
+     "visitas": 11
+    },
+    {
+     "pais": "MX",
+     "visitas": 7
+    },
+    {
+     "pais": "IN",
+     "visitas": 5
     }
    ],
-   "peticiones": 5053,
+   "peticiones": 2411,
    "procedencia": [],
    "serie": [
     {
      "dia": "00:00",
-     "visitas": 15
-    },
-    {
-     "dia": "01:00",
-     "visitas": 14
-    },
-    {
-     "dia": "02:00",
-     "visitas": 7
-    },
-    {
-     "dia": "03:00",
-     "visitas": 15
-    },
-    {
-     "dia": "04:00",
-     "visitas": 20
-    },
-    {
-     "dia": "05:00",
-     "visitas": 19
-    },
-    {
-     "dia": "06:00",
-     "visitas": 14
-    },
-    {
-     "dia": "07:00",
-     "visitas": 17
-    },
-    {
-     "dia": "08:00",
-     "visitas": 4
-    },
-    {
-     "dia": "09:00",
      "visitas": 13
     },
     {
-     "dia": "10:00",
-     "visitas": 16
+     "dia": "01:00",
+     "visitas": 13
     },
     {
-     "dia": "11:00",
-     "visitas": 19
+     "dia": "02:00",
+     "visitas": 12
     },
     {
-     "dia": "12:00",
-     "visitas": 6
-    },
-    {
-     "dia": "13:00",
-     "visitas": 21
-    },
-    {
-     "dia": "14:00",
+     "dia": "03:00",
      "visitas": 10
     },
     {
-     "dia": "15:00",
-     "visitas": 14
-    },
-    {
-     "dia": "16:00",
-     "visitas": 21
-    },
-    {
-     "dia": "17:00",
-     "visitas": 26
-    },
-    {
-     "dia": "18:00",
-     "visitas": 14
-    },
-    {
-     "dia": "19:00",
-     "visitas": 14
-    },
-    {
-     "dia": "20:00",
+     "dia": "04:00",
      "visitas": 6
     },
     {
-     "dia": "21:00",
-     "visitas": 6
+     "dia": "05:00",
+     "visitas": 10
     },
     {
-     "dia": "22:00",
+     "dia": "06:00",
+     "visitas": 18
+    },
+    {
+     "dia": "07:00",
+     "visitas": 15
+    },
+    {
+     "dia": "08:00",
+     "visitas": 52
+    },
+    {
+     "dia": "09:00",
+     "visitas": 10
+    },
+    {
+     "dia": "10:00",
+     "visitas": 2
+    },
+    {
+     "dia": "11:00",
+     "visitas": 43
+    },
+    {
+     "dia": "12:00",
      "visitas": 3
     },
     {
-     "dia": "23:00",
+     "dia": "13:00",
+     "visitas": 8
+    },
+    {
+     "dia": "14:00",
+     "visitas": 12
+    },
+    {
+     "dia": "15:00",
+     "visitas": 80
+    },
+    {
+     "dia": "16:00",
+     "visitas": 11
+    },
+    {
+     "dia": "17:00",
+     "visitas": 180
+    },
+    {
+     "dia": "18:00",
+     "visitas": 59
+    },
+    {
+     "dia": "19:00",
+     "visitas": 16
+    },
+    {
+     "dia": "20:00",
+     "visitas": 22
+    },
+    {
+     "dia": "21:00",
      "visitas": 26
+    },
+    {
+     "dia": "22:00",
+     "visitas": 10
+    },
+    {
+     "dia": "23:00",
+     "visitas": 11
     }
    ],
    "sistemas": [
     {
-     "nombre": "Android",
-     "visitas": 108
+     "nombre": "Unknown",
+     "visitas": 419
     },
     {
-     "nombre": "Unknown",
-     "visitas": 102
+     "nombre": "Android",
+     "visitas": 97
     },
     {
      "nombre": "Windows",
-     "visitas": 46
-    },
-    {
-     "nombre": "iOS",
-     "visitas": 38
+     "visitas": 67
     },
     {
      "nombre": "MacOSX",
-     "visitas": 35
+     "visitas": 39
+    },
+    {
+     "nombre": "iOS",
+     "visitas": 17
     },
     {
      "nombre": "Linux",
-     "visitas": 11
+     "visitas": 3
     }
    ],
    "top": [
     {
      "cambio": null,
      "ruta": "/",
-     "visitas": 101
+     "visitas": 83
     },
     {
      "cambio": null,
-     "ruta": "/como-funciona-draft-nba-sorteo-picks-rondas/",
+     "ruta": "/boston-se-lleva-la-nba-cup-2026-la-copeta-coje-fuerza-confirmaciones-y-sorpresas-y-otra-final-perdida-para-wemby/",
+     "visitas": 24
+    },
+    {
+     "cambio": null,
+     "ruta": "/houston-rockets-de-estrella-en-estrella-y-tiro-porque-me-toca/",
      "visitas": 15
     },
     {
      "cambio": null,
-     "ruta": "/calendario",
+     "ruta": "/mayores-robos-draft-nba-jokic-ginobili/",
+     "visitas": 14
+    },
+    {
+     "cambio": null,
+     "ruta": "/mercado",
+     "visitas": 13
+    },
+    {
+     "cambio": null,
+     "ruta": "/curiosidades",
+     "visitas": 10
+    },
+    {
+     "cambio": null,
+     "ruta": "/top-10-rookies-temporada-2026-27/",
+     "visitas": 10
+    },
+    {
+     "cambio": null,
+     "ruta": "/miami-heat-2026-27-plantilla-rotacion-claves-arranque/",
      "visitas": 10
     },
     {
      "cambio": null,
      "ruta": "/glosario/",
-     "visitas": 8
+     "visitas": 9
     },
     {
      "cambio": null,
-     "ruta": "/curiosidades",
-     "visitas": 7
-    },
-    {
-     "cambio": null,
-     "ruta": "/franquicias/utah-jazz",
-     "visitas": 7
-    },
-    {
-     "cambio": null,
-     "ruta": "/mayores-robos-draft-nba-jokic-ginobili/",
-     "visitas": 7
-    },
-    {
-     "cambio": null,
-     "ruta": "/franquicias/portland-trail-blazers",
-     "visitas": 7
-    },
-    {
-     "cambio": null,
-     "ruta": "/salary-cap-nba-explicado-luxury-tax-aprons/",
-     "visitas": 6
-    },
-    {
-     "cambio": null,
-     "ruta": "/julius-randle-brooklyn-minnesota-traspaso/",
-     "visitas": 6
+     "ruta": "/capitulo-nuevo-en-portland-estan-listos-para-dar-el-siguiente-gran-paso-y-competir/",
+     "visitas": 9
     }
    ],
-   "visitas": 336,
-   "visitas_previas": 387
+   "visitas": 613,
+   "visitas_previas": 336
   },
   "mes": {
    "articulos": [],
    "dispositivos": [
     {
      "tipo": "desktop",
-     "visitas": 12320
+     "visitas": 13440
     },
     {
      "tipo": "mobile",
-     "visitas": 4240
+     "visitas": 4330
     },
     {
      "tipo": "tablet",
@@ -319,73 +315,73 @@
    "navegadores": [
     {
      "nombre": "Unknown",
-     "visitas": 5240
+     "visitas": 5560
+    },
+    {
+     "nombre": "Chrome",
+     "visitas": 3700
     },
     {
      "nombre": "GoogleBot",
      "visitas": 3640
     },
     {
-     "nombre": "Chrome",
-     "visitas": 3360
-    },
-    {
      "nombre": "BingBot",
-     "visitas": 1490
+     "visitas": 1480
     },
     {
      "nombre": "ChromeMobile",
-     "visitas": 750
+     "visitas": 920
     },
     {
      "nombre": "TwitterBot",
-     "visitas": 700
+     "visitas": 840
     },
     {
      "nombre": "Curl",
-     "visitas": 530
+     "visitas": 520
     },
     {
      "nombre": "ChromeHeadless",
-     "visitas": 190
+     "visitas": 250
     }
    ],
-   "nota": "parcial: 31-oct a 13-dic. Visitas de lectura de Cloudflare (muestreado). Top, países, dispositivos, navegadores y sistemas del mes: 07-nov a 07-dic, sin recalcular (solo los lunes).",
+   "nota": "parcial: 31-oct a 14-dic. Visitas de lectura de Cloudflare (muestreado). Top, países, dispositivos, navegadores y sistemas del mes recalculados el 15-dic con la muestra del 15-nov a 14-dic (la consulta muestreada solo retiene 30 días). /wp-admin/install.php queda fuera del top por la regla de escáneres (no por cambio de datos).",
    "paises": [
     {
      "pais": "US",
-     "visitas": 8280
+     "visitas": 9200
     },
     {
      "pais": "ES",
-     "visitas": 4380
+     "visitas": 4880
     },
     {
      "pais": "DE",
-     "visitas": 1430
+     "visitas": 1320
     },
     {
      "pais": "BR",
-     "visitas": 410
+     "visitas": 320
     },
     {
-     "pais": "RU",
-     "visitas": 340
+     "pais": "NL",
+     "visitas": 210
     },
     {
      "pais": "MX",
-     "visitas": 220
+     "visitas": 210
     },
     {
      "pais": "SE",
-     "visitas": 150
+     "visitas": 170
     },
     {
-     "pais": "IN",
-     "visitas": 120
+     "pais": "SG",
+     "visitas": 140
     }
    ],
-   "peticiones": 168479,
+   "peticiones": 170421,
    "procedencia": [],
    "serie": [
     {
@@ -559,91 +555,91 @@
     {
      "dia": "2026-12-13",
      "visitas": 327
+    },
+    {
+     "dia": "2026-12-14",
+     "visitas": 609
     }
    ],
    "sistemas": [
     {
      "nombre": "Unknown",
-     "visitas": 8380
+     "visitas": 8990
     },
     {
      "nombre": "Android",
-     "visitas": 3990
+     "visitas": 3860
     },
     {
      "nombre": "Windows",
-     "visitas": 2110
+     "visitas": 2550
     },
     {
      "nombre": "MacOSX",
-     "visitas": 1610
+     "visitas": 1600
     },
     {
      "nombre": "Linux",
-     "visitas": 350
+     "visitas": 400
     },
     {
      "nombre": "iOS",
-     "visitas": 130
-    },
-    {
-     "nombre": "ChromeOS",
-     "visitas": 0
+     "visitas": 380
     }
    ],
    "top": [
     {
      "cambio": null,
      "ruta": "/",
-     "visitas": 2460
+     "visitas": 2690
     },
     {
      "cambio": null,
      "ruta": "/calendario",
-     "visitas": 600
+     "visitas": 570
     },
     {
      "cambio": null,
      "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
-     "visitas": 420
+     "visitas": 360
     },
     {
      "cambio": null,
-     "ruta": "/wp-admin/install.php",
+     "ruta": "/glosario/",
+     "visitas": 340
+    },
+    {
+     "cambio": null,
+     "ruta": "/jugadores",
      "visitas": 330
     },
     {
      "cambio": null,
      "ruta": "/mercado",
-     "visitas": 330
+     "visitas": 300
     },
     {
      "cambio": null,
-     "ruta": "/jugadores",
-     "visitas": 240
-    },
-    {
-     "cambio": null,
-     "ruta": "/aviso-legal/",
-     "visitas": 230
-    },
-    {
-     "cambio": null,
-     "ruta": "/top-10-rookies-temporada-2026-27/",
-     "visitas": 230
-    },
-    {
-     "cambio": null,
-     "ruta": "/como-funciona-draft-nba-sorteo-picks-rondas/",
-     "visitas": 220
+     "ruta": "/franquicias/boston-celtics",
+     "visitas": 250
     },
     {
      "cambio": null,
      "ruta": "/europa",
+     "visitas": 250
+    },
+    {
+     "cambio": null,
+     "ruta": "/franquicias/los-angeles-lakers",
+     "visitas": 230
+    },
+    {
+     "cambio": null,
+     "ruta": "/aviso-legal/",
      "visitas": 220
     }
    ],
-   "visitas": 19768,
+   "visitas": 20377,
    "visitas_previas": null
   },
   "semana": {
@@ -651,93 +647,89 @@
    "dispositivos": [
     {
      "tipo": "desktop",
-     "visitas": 3194
+     "visitas": 2769
     },
     {
      "tipo": "mobile",
-     "visitas": 1064
+     "visitas": 1259
     },
     {
      "tipo": "tablet",
-     "visitas": 6
+     "visitas": 13
     }
    ],
    "navegadores": [
     {
+     "nombre": "Unknown",
+     "visitas": 1109
+    },
+    {
      "nombre": "Chrome",
-     "visitas": 1754
+     "visitas": 940
     },
     {
      "nombre": "GoogleBot",
-     "visitas": 1090
-    },
-    {
-     "nombre": "Unknown",
-     "visitas": 801
-    },
-    {
-     "nombre": "BingBot",
-     "visitas": 304
+     "visitas": 756
     },
     {
      "nombre": "ChromeMobile",
-     "visitas": 106
+     "visitas": 497
     },
     {
-     "nombre": "Curl",
-     "visitas": 56
+     "nombre": "BingBot",
+     "visitas": 227
+    },
+    {
+     "nombre": "TwitterBot",
+     "visitas": 154
     },
     {
      "nombre": "MobileSafari",
-     "visitas": 46
+     "visitas": 129
     },
     {
      "nombre": "AppleBot",
-     "visitas": 26
+     "visitas": 82
     }
    ],
-   "nota": "últimos 7 días UTC (07-dic a 13-dic). Visitas de lectura del histórico (13-dic UTC). Peticiones: 07 a 12-dic de httpRequests1dGroups y 13-dic de la lectura 1h de Madrid (criterio mixto, igual que el panel anterior). Top, países, dispositivos, navegadores y sistemas: sin recalcular (solo los lunes).",
+   "nota": "últimos 7 días UTC (08-dic a 14-dic). Visitas de lectura del histórico (14-dic UTC). Peticiones: 08 a 13-dic de httpRequests1dGroups y 14-dic de la lectura 1h de Madrid (criterio mixto, igual que el panel anterior). Top, países, dispositivos, navegadores y sistemas recalculados el 15-dic sobre la muestra de 08-dic a 14-dic (UTC; lista de escáneres excluida del top).",
    "paises": [
     {
      "pais": "US",
-     "visitas": 2340
+     "visitas": 2285
     },
     {
      "pais": "ES",
-     "visitas": 794
+     "visitas": 761
     },
     {
      "pais": "DE",
-     "visitas": 520
-    },
-    {
-     "pais": "SG",
-     "visitas": 68
+     "visitas": 208
     },
     {
      "pais": "BR",
-     "visitas": 62
+     "visitas": 89
     },
     {
-     "pais": "IN",
-     "visitas": 43
+     "pais": "NL",
+     "visitas": 76
+    },
+    {
+     "pais": "GB",
+     "visitas": 54
     },
     {
      "pais": "FR",
-     "visitas": 42
+     "visitas": 50
     },
     {
-     "pais": "UA",
-     "visitas": 37
+     "pais": "CN",
+     "visitas": 43
     }
    ],
-   "peticiones": 29092,
+   "peticiones": 25785,
    "procedencia": [],
    "serie": [
-    {
-     "dia": "2026-12-07",
-     "visitas": 1159
-    },
     {
      "dia": "2026-12-08",
      "visitas": 648
@@ -761,92 +753,92 @@
     {
      "dia": "2026-12-13",
      "visitas": 327
+    },
+    {
+     "dia": "2026-12-14",
+     "visitas": 609
     }
    ],
    "sistemas": [
     {
      "nombre": "Unknown",
-     "visitas": 1352
-    },
-    {
-     "nombre": "Windows",
-     "visitas": 1082
+     "visitas": 1640
     },
     {
      "nombre": "Android",
-     "visitas": 1006
+     "visitas": 956
+    },
+    {
+     "nombre": "Windows",
+     "visitas": 655
     },
     {
      "nombre": "MacOSX",
-     "visitas": 525
-    },
-    {
-     "nombre": "Linux",
-     "visitas": 247
+     "visitas": 430
     },
     {
      "nombre": "iOS",
-     "visitas": 50
+     "visitas": 291
     },
     {
-     "nombre": "ChromeOS",
-     "visitas": 2
+     "nombre": "Linux",
+     "visitas": 69
     }
    ],
    "top": [
     {
      "cambio": null,
      "ruta": "/",
-     "visitas": 590
+     "visitas": 624
     },
     {
      "cambio": null,
      "ruta": "/calendario",
-     "visitas": 175
-    },
-    {
-     "cambio": null,
-     "ruta": "/mayores-robos-draft-nba-jokic-ginobili/",
-     "visitas": 86
-    },
-    {
-     "cambio": null,
-     "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
-     "visitas": 86
-    },
-    {
-     "cambio": null,
-     "ruta": "/top-10-rookies-temporada-2026-27/",
-     "visitas": 79
-    },
-    {
-     "cambio": null,
-     "ruta": "/jugadores",
-     "visitas": 76
-    },
-    {
-     "cambio": null,
-     "ruta": "/curiosidades",
-     "visitas": 72
+     "visitas": 132
     },
     {
      "cambio": null,
      "ruta": "/glosario/",
-     "visitas": 69
+     "visitas": 98
+    },
+    {
+     "cambio": null,
+     "ruta": "/jugadores",
+     "visitas": 81
+    },
+    {
+     "cambio": null,
+     "ruta": "/franquicias/boston-celtics",
+     "visitas": 80
     },
     {
      "cambio": null,
      "ruta": "/mercado",
-     "visitas": 61
+     "visitas": 80
     },
     {
      "cambio": null,
-     "ruta": "/ncaa-draft",
-     "visitas": 54
+     "ruta": "/houston-rockets-de-estrella-en-estrella-y-tiro-porque-me-toca/",
+     "visitas": 71
+    },
+    {
+     "cambio": null,
+     "ruta": "/mayores-robos-draft-nba-jokic-ginobili/",
+     "visitas": 70
+    },
+    {
+     "cambio": null,
+     "ruta": "/espanoles-en-la-ncaa-2026-27-guia-de-la-temporada/",
+     "visitas": 60
+    },
+    {
+     "cambio": null,
+     "ruta": "/contratos-two-way-nba-explicado/",
+     "visitas": 57
     }
    ],
-   "visitas": 4498,
-   "visitas_previas": 3389
+   "visitas": 3948,
+   "visitas_previas": 4228
   }
  },
  "tendencia_semanal": [
@@ -889,6 +881,12 @@
    "peticiones": 29229,
    "semana": "2026-W50",
    "visitas": 4498
+  },
+  {
+   "nota": "parcial: 14-dic",
+   "peticiones": 2411,
+   "semana": "2026-W51",
+   "visitas": 609
   }
  ]
 }
