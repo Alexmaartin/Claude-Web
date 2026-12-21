@@ -67,6 +67,7 @@ Son instrucciones directas de Alejandro. Mandan sobre cualquier patrón observad
 
 ## Historial
 
+- 2026-12-21: pasada semanal (encargo de JalandBot). Desde el corte del 2026-12-14: 0 ediciones humanas en la colección `ediciones`. Corpus: sin artículos nuevos (total 43 de Alejandro en WordPress). Sin cambios en patrones ni alertas. `ESTILO.md` no se ha modificado.
 - 2026-12-14: pasada semanal (encargo de JalandBot). Desde el corte del 2026-12-07: 0 ediciones humanas en la colección `ediciones` (la consulta no devolvió documentos). Corpus: sin artículos nuevos (total 43 de Alejandro en WordPress). Sin cambios en patrones ni alertas. `ESTILO.md` no se ha modificado.
 - 2026-12-07: pasada semanal (encargo de JalandBot). Desde el corte del 2026-11-30: 2 ediciones con contenido, ambas en `mayores-robos-draft-nba-jokic-ginobili` (2026-12-03, `yebg5llcw1pon9omjb8f` y `2a6mlnt3eofy4zsiz83m`). Las correcciones del Verificador no se cuentan. Corpus: 1 artículo nuevo (`mayores-robos-draft-nba-jokic-ginobili`, 2026-12-06) guardado en `editorial/corpus/nuevos/` y añadido a `AUTORES.tsv` (total 43 de Alejandro en WordPress). Se confirma «quitar frases de fuentes» (2 artículos) y se añaden dos alertas. Hay además un error factual nuevo (Rodman, puesto 27 → 57), que va en la alerta técnica, no en patrones. `ESTILO.md` no se ha modificado.
 - 2026-10-30: archivo creado. Primera versión sin patrones.
